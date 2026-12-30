@@ -2,6 +2,8 @@
 
 This directory contains the generation and evaluation pipeline for Agent-STITCH-S synthetic data.
 
+Pick one synthetic example and track its identifier through [generation](generate) and [evaluation](eval). If a field disappears, compare the [prompt templates](prompts) with the order of operations in [pipeline.py](pipeline.py) before regenerating a batch.
+
 ## Layout
 
 ```text
